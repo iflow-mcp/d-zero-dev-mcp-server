@@ -1,5 +1,5 @@
 {
-	"name": "@d-zero/mcp-server",
+	"name": "@iflow-mcp/d-zero-mcp-server",
 	"version": "0.5.0",
 	"description": "D-Zero frontend coding MCP server",
 	"repository": "https://github.com/d-zero-dev/mcp-server.git",
@@ -19,7 +19,7 @@
 		"dist"
 	],
 	"bin": {
-		"mcp-server": "./dist/bin.js"
+		"iflow-mcp-d-zero-mcp-server": "./dist/bin.js"
 	},
 	"scripts": {
 		"build": "tsc --project tsconfig.build.json",
